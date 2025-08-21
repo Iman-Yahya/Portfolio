@@ -1,7 +1,6 @@
 "use client";
 import React, { useRef } from "react";
 import ProjectCard from "./ProjectCard";
-import ProjectTag from "./ProjectTag";
 import { motion, useInView } from "framer-motion";
 
 const projectsData = [
@@ -9,7 +8,7 @@ const projectsData = [
     id: 1,
     title: "Fruit Drinks Animation",
     description: "A fresh and vibrant collection of refreshing fruit drinks",
-    image: "/images/6.jpeg",
+    image: "/Images/6.jpeg",
     tag: ["All", "Web"],
     previewUrl: "https://www.behance.net/gallery/232295821/Fruit-Burst-A-Refreshing-Drink-Series",
   },
@@ -17,7 +16,7 @@ const projectsData = [
     id: 2,
     title: "Nutrain",
     description: "A modern nutrition and wellness app designed to make healthy eating simple, enjoyable, and accessible",
-    image: "/images/5.jpeg",
+    image: "/Images/5.jpeg",
     tag: ["All", "Mobile"],
     previewUrl: "https://www.behance.net/gallery/232314991/Nutrain-Health-Fitness-App",
   },
@@ -25,7 +24,7 @@ const projectsData = [
     id: 3,
     title: "Hadithi App",
     description: "An interactive storytelling app that brings African tales to life for children and families",
-    image: "/images/3.jpeg",
+    image: "/Images/3.jpeg",
     tag: ["All", "Mobile"],
     previewUrl: "https://www.behance.net/gallery/232312521/Hadithi-App",
   },
@@ -33,7 +32,7 @@ const projectsData = [
     id: 4,
     title: "Pastry Site",
     description: "The design captures warmth, charm, and indulgence of a bakery experience",
-    image: "/images/4.jpeg",
+    image: "/Images/4.jpeg",
     tag: ["All", "Web"],
     previewUrl: "https://www.behance.net/gallery/232298781/Yumlet-Pastry-Site",
   },
@@ -41,7 +40,7 @@ const projectsData = [
     id: 5,
     title: "Crisps Packaging",
     description: "A bold and playful crisps packaging series designed to stand-out on shelves",
-    image: "/images/2.jpeg",
+    image: "/Images/2.jpeg",
     tag: ["All"],
     previewUrl: "https://www.behance.net/gallery/232288675/Crisps-Packaging-Redesign",
   },
@@ -49,7 +48,7 @@ const projectsData = [
     id: 6,
     title: "Kiddies Crisps Packaging",
     description: "A playful and colorful crisps packaging designed especially for kids",
-    image: "/images/1.jpeg",
+    image: "/Images/1.jpeg",
     tag: ["All"],
     previewUrl: "https://www.behance.net/gallery/232305917/Kids-Crisps-Packaging",
   },
