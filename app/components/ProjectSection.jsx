@@ -55,7 +55,7 @@ const projectsData = [
   },
 ];
 
-const ProjectsSection = () => {
+const ProjectSection = () => {
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true });
 
@@ -95,4 +95,4 @@ const ProjectsSection = () => {
   );
 };
 
-export default ProjectsSection;
+export default ProjectSection;
