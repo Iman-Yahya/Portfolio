@@ -8,14 +8,13 @@ const TAB_DATA = [
     title: "Skills",
     id: "skills",
     content: (
-      <ul className="list-disc pl-2 text-sm" >
-        <li>UI Design</li>
-        <li>UX Design</li>
-        <li>Prototyping</li>
-        <li>Responsive Design</li>
-        <li>Visual Branding</li>
-        <li>Design Systems</li>
-        <li>Design Fundamentals</li>
+      <ul className="list-disc pl-2 text-sm">
+        <li>Frontend Development</li>
+        <li>Frameworks & Libraries</li>
+        <li>Styling & UI</li>
+        <li>Version Control</li>
+        <li>Build & Tools</li>
+        <li>APIs & Data</li>
       </ul>
     ),
   },
@@ -53,21 +52,22 @@ const AboutSection = () => {
   return (
     <section className="text-white mt-20" id="about">
       <div className="md:grid md:grid-cols-2 gap-8 items-center py-8 px-4 xl:gap-16 sm:py-16 xl:px-16">
-        <Image src="/Images/tools.png" width={500} height={500} alt="Tools" />
+        <Image src="/Images/3d.png" width={500} height={500} alt="Tools" />
         <div className="mt-4 md:mt-0 text-left flex flex-col h-full">
           <h2 className="text-4xl font-bold mb-4 bg-gradient-to-r from-pink-400 to-purple-500 bg-clip-text text-transparent">
             About Me
           </h2>
 
-        
           <p className="text-base lg:text-sm text-justify">
-            I am a visual storyteller and UI/UX designer with a deep love for culture, creativity, and meaningful design.
-            I craft digital experiences that don't just look good — they feel right.
-            My work blends clean interfaces with soul, strategy with storytelling, and user needs with bold visuals.
-            Whether I'm designing an app, a site, or a product, my goal is always the same: to create designs that inform,
-            connect, and inspire.
-            Fueled by curiosity, community, and a childhood love for animation, I'm on a mission to design products
-            that leave a lasting impact — and look amazing while doing it.
+            I am a frontend web developer passionate about crafting clean,
+            modern, and user friendly websites. I enjoy bringing ideas to life
+            through code, turning concepts into interactive experiences that
+            people love using. When i'm not coding, you'll find me exploring
+            design trends, experimenting with UI/UX ideas, or working on
+            personal projects that challenge me creatively. For me web
+            development is more than just building websites, it's about
+            story-telling, problem-solving, and making the web a more beautiful
+            and functional place.
           </p>
 
           <div className="flex flex-row justify-start mt-8 space-x-4">
@@ -87,7 +87,6 @@ const AboutSection = () => {
             ))}
           </div>
 
-  
           <div className="mt-8">
             {TAB_DATA.find((t) => t.id === tab).content}
           </div>

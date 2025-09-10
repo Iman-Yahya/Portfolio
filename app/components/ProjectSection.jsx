@@ -2,55 +2,48 @@
 import React, { useRef } from "react";
 import ProjectCard from "./ProjectCard";
 import { motion, useInView } from "framer-motion";
+import { FaGithub } from "react-icons/fa";
 
 const projectsData = [
   {
     id: 1,
-    title: "Fruit Drinks Animation",
-    description: "A fresh and vibrant collection of refreshing fruit drinks",
-    image: "/Images/6.jpeg",
+    title: "E-commerce Site",
+    description:
+      "A fully responsive e-commerce platform built with Next.js, featuring product listings, shopping cart functionality, and a seamless checkout flow for an intuitive shopping experience.",
+    image: "/Images/b.jpeg",
     tag: ["All", "Web"],
-    previewUrl: "https://www.behance.net/gallery/232295821/Fruit-Burst-A-Refreshing-Drink-Series",
+    previewUrl: "https://e-commerce-site-psi-eight.vercel.app/",
+    githubUrl: "https://github.com/Iman-Yahya/E-commerce-site",
   },
   {
     id: 2,
-    title: "Nutrain",
-    description: "A modern nutrition and wellness app designed to make healthy eating simple, enjoyable, and accessible",
-    image: "/Images/5.jpeg",
-    tag: ["All", "Mobile"],
-    previewUrl: "https://www.behance.net/gallery/232314991/Nutrain-Health-Fitness-App",
+    title: "Blog Site",
+    description:
+      "A modern blog platform built with Next.js where users can read, write, share, and explore articles. Features a clean responsive layout, and smooth navigation for an engaging reading experience.",
+    image: "/Images/blog.png",
+    tag: ["All", "Web"],
+    previewUrl: "https://blog-site-five-swart.vercel.app/",
+    githubUrl: "https://github.com/Iman-Yahya/Blog-site",
   },
   {
     id: 3,
-    title: "Hadithi App",
-    description: "An interactive storytelling app that brings African tales to life for children and families",
-    image: "/Images/3.jpeg",
-    tag: ["All", "Mobile"],
-    previewUrl: "https://www.behance.net/gallery/232312521/Hadithi-App",
+    title: "Admin Dashboard",
+    description:
+      "A sleek admin dashboard built with Next14 and Tailwind Css, featuring data visualization, user management, and real-time analytics for efficient monitoring and control.",
+    image: "/Images/c.jpeg",
+    tag: ["All", "Web"],
+    previewUrl: "https://github.com/Iman-Yahya/Admin-Dashboard",
+    githubUrl: "https://github.com/Iman-Yahya/Admin-Dashboard",
   },
   {
     id: 4,
-    title: "Pastry Site",
-    description: "The design captures warmth, charm, and indulgence of a bakery experience",
-    image: "/Images/4.jpeg",
-    tag: ["All", "Web"],
-    previewUrl: "https://www.behance.net/gallery/232298781/Yumlet-Pastry-Site",
-  },
-  {
-    id: 5,
-    title: "Crisps Packaging",
-    description: "A bold and playful crisps packaging series designed to stand-out on shelves",
-    image: "/Images/2.jpeg",
-    tag: ["All"],
-    previewUrl: "https://www.behance.net/gallery/232288675/Crisps-Packaging-Redesign",
-  },
-  {
-    id: 6,
-    title: "Kiddies Crisps Packaging",
-    description: "A playful and colorful crisps packaging designed especially for kids",
-    image: "/Images/1.jpeg",
-    tag: ["All"],
-    previewUrl: "https://www.behance.net/gallery/232305917/Kids-Crisps-Packaging",
+    title: "Hadithi App",
+    description:
+      "An interactive space where children don't just watch, they learn, listen and belong. This is a culturally rich, child-friendly storytime app designed to reconnect kids with the soul of African storytelling.",
+    image: "/Images/3.jpeg",
+
+    tag: ["All", "App"],
+    previewUrl: "https://www.behance.net/imanyahya",
   },
 ];
 
@@ -82,7 +75,21 @@ const ProjectSection = () => {
             transition={{ duration: 0.5, delay: index * 0.2 }}
           >
             <ProjectCard
-              title={project.title}
+              title={
+                <div className="flex items-center gap-2">
+                  <span>{project.title}</span>
+                  {project.githubUrl && project.title !== "Hadithi App" && (
+                    <a
+                      href={project.githubUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-gray-500 hover:text-black transition-colors"
+                    >
+                      <FaGithub size={16} />
+                    </a>
+                  )}
+                </div>
+              }
               description={project.description}
               imgUrl={project.image}
               previewUrl={project.previewUrl}

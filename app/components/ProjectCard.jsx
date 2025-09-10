@@ -6,13 +6,21 @@ const ProjectCard = ({ imgUrl, title, description, previewUrl }) => {
     <div>
       <div
         className="h-52 md:h-72 rounded-t-xl"
-        style={{ background: `url(${imgUrl})`, backgroundSize: "cover", backgroundPosition: "center" }}
+        style={{
+          background: `url(${imgUrl})`,
+          backgroundSize: "cover",
+          backgroundPosition: "center",
+        }}
       ></div>
 
-      
       <div className="text-white rounded-b-xl mt-3 bg-[#181818] py-6 px-4">
         <h5 className="text-m mb-2 text-purple-300">
-          <Link href={previewUrl} target="_blank" rel="noopener noreferrer" className="hover:underline">
+          <Link
+            href={previewUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:underline"
+          >
             {title}
           </Link>
         </h5>

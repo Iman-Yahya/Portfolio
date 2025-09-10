@@ -34,28 +34,25 @@ const EmailSection = () => {
   return (
     <section
       id="contact"
-      className="grid md:grid-cols-2 mt-32 py-24 gap-4 relative" 
+      className="grid md:grid-cols-2 mt-32 py-24 gap-4 relative"
     >
-     
       <div className="col-span-2 text-center mb-8">
         <h2 className="text-4xl font-bold bg-gradient-to-r from-pink-400 to-purple-500 bg-clip-text text-transparent">
           Contact
         </h2>
       </div>
 
-
       <div className="z-10">
-        <h5 className="text-lg font-bold text-white my-2">Let&apos;s Connect</h5>
+        <h5 className="text-lg font-bold text-white my-2">
+          Let&apos;s Connect
+        </h5>
         <p className="text-[#ADB7BE] mb-4 max-w-md text-m">
           I&apos;m currently looking for new opportunities, my inbox is always
           open. Whether you have a question or just want to say hi, I&apos;ll
           try my best to get back to you!
         </p>
-        <p className="text-[#ADB7BE] mb-4 max-w-md">
-        📧muthoniyahya@gmail.com
-        </p>
+        <p className="text-[#ADB7BE] mb-4 max-w-md">📧muthoniyahya@gmail.com</p>
 
- 
         <div className="socials flex flex-row gap-4">
           <Link
             href="https://www.linkedin.com/in/iman-yahya-/"
@@ -67,7 +64,6 @@ const EmailSection = () => {
         </div>
       </div>
 
-   
       <div>
         {emailSubmitted ? (
           <p className="text-green-500 text-sm mt-2">
