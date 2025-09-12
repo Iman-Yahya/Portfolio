@@ -10,7 +10,7 @@ const projectsData = [
     title: "E-commerce Site",
     description:
       "A fully responsive e-commerce platform built with Next.js, featuring product listings, shopping cart functionality, and a seamless checkout flow for an intuitive shopping experience.",
-    image: "/Images/b.jpeg",
+    image: "/Images/cartify.png",
     tag: ["All", "Web"],
     previewUrl: "https://e-commerce-site-psi-eight.vercel.app/",
     githubUrl: "https://github.com/Iman-Yahya/E-commerce-site",
@@ -30,7 +30,7 @@ const projectsData = [
     title: "Admin Dashboard",
     description:
       "A sleek admin dashboard built with Next14 and Tailwind Css, featuring data visualization, user management, and real-time analytics for efficient monitoring and control.",
-    image: "/Images/c.jpeg",
+    image: "/Images/dashboard.png",
     tag: ["All", "Web"],
     previewUrl: "https://github.com/Iman-Yahya/Admin-Dashboard",
     githubUrl: "https://github.com/Iman-Yahya/Admin-Dashboard",
@@ -40,7 +40,7 @@ const projectsData = [
     title: "Hadithi App",
     description:
       "An interactive space where children don't just watch, they learn, listen and belong. This is a culturally rich, child-friendly storytime app designed to reconnect kids with the soul of African storytelling.",
-    image: "/Images/3.jpeg",
+    image: "/Images/hadithi.png",
 
     tag: ["All", "App"],
     previewUrl: "https://www.behance.net/imanyahya",

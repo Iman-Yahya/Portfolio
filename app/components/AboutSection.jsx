@@ -5,20 +5,6 @@ import TabButton from "./TabButton";
 
 const TAB_DATA = [
   {
-    title: "Skills",
-    id: "skills",
-    content: (
-      <ul className="list-disc pl-2 text-sm">
-        <li>Frontend Development</li>
-        <li>Frameworks & Libraries</li>
-        <li>Styling & UI</li>
-        <li>Version Control</li>
-        <li>Build & Tools</li>
-        <li>APIs & Data</li>
-      </ul>
-    ),
-  },
-  {
     title: "Education",
     id: "education",
     content: (
@@ -40,7 +26,7 @@ const TAB_DATA = [
 ];
 
 const AboutSection = () => {
-  const [tab, setTab] = useState("skills");
+  const [tab, setTab] = useState("education");
   const [isPending, startTransition] = useTransition();
 
   const handleTabChange = (id) => {
@@ -60,35 +46,35 @@ const AboutSection = () => {
 
           <p className="text-base lg:text-sm text-justify">
             I am a frontend web developer passionate about crafting clean,
-            modern, and user friendly websites. I enjoy bringing ideas to life
+            modern, and user-friendly websites. I enjoy bringing ideas to life
             through code, turning concepts into interactive experiences that
-            people love using. When i'm not coding, you'll find me exploring
+            people love using. When I'm not coding, you'll find me exploring
             design trends, experimenting with UI/UX ideas, or working on
-            personal projects that challenge me creatively. For me web
-            development is more than just building websites, it's about
-            story-telling, problem-solving, and making the web a more beautiful
+            personal projects that challenge me creatively. For me, web
+            development is more than just building websites—it's about
+            storytelling, problem-solving, and making the web a more beautiful
             and functional place.
           </p>
 
           <div className="flex flex-row justify-start mt-8 space-x-4">
-            {["skills", "education", "certifications"].map((id) => (
+            {TAB_DATA.map((tabItem) => (
               <TabButton
-                key={id}
-                selectTab={() => handleTabChange(id)}
-                active={tab === id}
+                key={tabItem.id}
+                selectTab={() => handleTabChange(tabItem.id)}
+                active={tab === tabItem.id}
                 className={`transition-colors duration-300 ${
-                  tab === id
+                  tab === tabItem.id
                     ? "bg-gradient-to-r from-pink-400 to-purple-500 text-white"
                     : "hover:bg-gradient-to-r hover:from-pink-400 hover:to-purple-500 hover:text-white"
                 }`}
               >
-                {id.charAt(0).toUpperCase() + id.slice(1)}
+                {tabItem.title}
               </TabButton>
             ))}
           </div>
 
           <div className="mt-8">
-            {TAB_DATA.find((t) => t.id === tab).content}
+            {TAB_DATA.find((t) => t.id === tab)?.content}
           </div>
         </div>
       </div>
