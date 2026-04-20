@@ -63,7 +63,7 @@ const ProjectSection = () => {
 
       <div
         ref={ref}
-        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
+        className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 items-start"
       >
         {projectsData.map((project, index) => (
           <motion.div
@@ -72,12 +72,13 @@ const ProjectSection = () => {
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
             transition={{ duration: 0.5, delay: index * 0.2 }}
+            className="h-full"
           >
             <ProjectCard
               title={
                 <div className="flex items-center gap-2">
                   <span>{project.title}</span>
-                  {project.githubUrl && project.title !== "Hadithi App" && (
+                  {project.githubUrl && (
                     <a
                       href={project.githubUrl}
                       target="_blank"
