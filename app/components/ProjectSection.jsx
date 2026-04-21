@@ -39,7 +39,7 @@ const projectsData = [
     id: 4,
     title: "Girls Agency Lab Website",
     description:
-      "Developed a responsive research website using Next.js with CloudCannon for content management. I worked collaboratively with a team, taking ownership of the Home, About, and Services pages, where I: built reusable content, implemented responsive layouts, structured content for scalability within the CMS, and ensured smooth user experience and performance across devices.",
+      "Developed a responsive research website using Next.js with CloudCannon for content management. I worked collaboratively with a team, taking ownership of the Home, AGAS, and Services pages, where I built reusable content, implemented responsive layouts, structured content for scalability within the CMS, and ensured smooth user experience and performance across devices.",
     image: "/Images/agas.png",
     tag: ["All", "App"],
     previewUrl: "https://girlsagencylab.com/",
